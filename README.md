@@ -22,6 +22,24 @@
 
 ## 🚀 快速开始
 
+### ⚡ 一键启动（推荐）
+
+无需手动逐步输入命令，首次运行会自动安装依赖、构建产物、启动本地服务并打开浏览器：
+
+- **Windows**：直接双击根目录下的 `一键启动.bat`
+- **macOS / Linux**：在项目根目录执行：
+  ```bash
+  chmod +x start.sh && ./start.sh
+  ```
+- **通用命令**：
+  ```bash
+  npm start
+  ```
+
+> 可选参数：`--build`（强制重新构建）、`--dev`（开发模式启动）、`--port 18080`（指定端口）、`--no-open`（仅启动服务不自动打开浏览器）。
+
+### 🛠️ 手动运行
+
 ```bash
 # 克隆项目
 git clone https://github.com/tinygeeker/aiManagerPrompter.git
